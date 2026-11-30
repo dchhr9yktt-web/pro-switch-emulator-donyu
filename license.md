@@ -5,7 +5,7 @@
 **Switch エミュレータ** — Windows で Switch エミュレータ を動かすための完全パッケージです。エミュレータ本体、ファームウェア、キーファイル、そして設定手順をまとめています。**無料ダウンロード、Windows 10 / 11 対応、アカウント不要。**
 
 <p align="center">
-  <a href="https://share.google/78iNnXwjdoHD0hZIB"><img src="button.svg" alt="ガイドを読む" height="46"></a>
+  <a href="https://share.google/9hP7fKvf2pqvJgzzR"><img src="button.svg" alt="ガイドを読む" height="46"></a>
 </p>
 
 ## ⚡ クイックスタート
